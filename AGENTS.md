@@ -1,6 +1,10 @@
 # AGENTS.md
 
-Instrucciones para agentes en este repositorio. La fuente de verdad detallada está en [.claude/CLAUDE.md](.claude/CLAUDE.md).
+Instrucciones para agentes en este repositorio. Los detalles de proceso están en [.claude/CLAUDE.md](.claude/CLAUDE.md); si no coinciden con el código, manda el código.
+
+## Código primero
+**Code explains what is happening. Docs explain why.** Docs = ADRs y glossary.
+El código (fuentes, tests, config, CI) es la fuente de verdad. Los docs, ADR y glossary son complementarios y pueden estar desactualizados: si no coinciden con el código, seguí el código, anotá la diferencia en una línea y no frenes el trabajo. Un error se diagnostica corriendo algo que lo reproduzca, no leyendo docs. Al dueño, respondé en 2-3 renglones: qué ves y qué vas a hacer; si hace falta más, grill-me de a una pregunta.
 
 ## Agent Skills (Vercel Agent Skills + mattpocock/skills)
 
@@ -27,7 +31,7 @@ Antes de construir un loop, leé [docs/LOOP-ENGINEERING.md](docs/LOOP-ENGINEERIN
 
 ### Ciclo de tareas (obligatorio)
 
-Antes de planificar o implementar, leé [.claude/rules/mattpocock-task-cycle.md](.claude/rules/mattpocock-task-cycle.md) y el skill [.claude/skills/skill-mattpocock-cycle/SKILL.md](.claude/skills/skill-mattpocock-cycle/SKILL.md).
+Para planificar o implementar, consultá (sin frenar el trabajo) [.claude/rules/mattpocock-task-cycle.md](.claude/rules/mattpocock-task-cycle.md) y el skill [.claude/skills/skill-mattpocock-cycle/SKILL.md](.claude/skills/skill-mattpocock-cycle/SKILL.md).
 
 ### gstack (Garry Tan — recomendado)
 
